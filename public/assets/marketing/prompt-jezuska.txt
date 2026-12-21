@@ -1,0 +1,19 @@
+Create a vertical 4:5 advertising image (1080 x 1350 px) in the style of a minimalist, dry-humoured IKEA print ad. One reference image is attached.
+
+REFERENCE – the door photo. Use only the door leaf from this photo (ignore the house, wall, plants and paving): a modern anthracite grey steel security entrance door with three vertical milled grooves and a short brushed-steel lever handle with a lock cylinder below it. Keep its exact colour, grooves and handle.
+
+SCENE: the front porch of a Hungarian family house on Christmas Eve, blue-hour dusk, gentle snowfall, snow on the steps. The anthracite security door from the reference is set into a plain light-plastered wall in the right half of the frame, firmly closed, clean, solid and immovable, a little snow at its base.
+
+In front of the closed door stands the Hungarian "Jézuska": a small, gentle child figure in a simple white robe with a soft warm golden glow around him, kind and sweet, never mocking. He is dragging a full-size, freshly cut Christmas tree (not decorated) behind him and stands next to a pile of wrapped presents with ribbons. Beside him hover two or three small winged angels in white gowns, also holding wrapped presents. All of them look puzzled and helpless at the locked door: the Jézuska scratches his head with one hand, one angel scratches the back of its head too, another shrugs. Gentle, warm, funny, heartwarming expressions, like a Christmas card, not irreverent. Full figures, together about 45 percent of the image height, standing on the porch in the right two-thirds of the frame.
+
+The upper left third of the image is calm dark-blue dusk sky with falling snow, and the lower left corner is a calm, darker, snowy area with no objects; both are reserved for typography that will be added later.
+
+No Santa Claus, no reindeer, no other people, no logos, no brand names, no signage, no house number, no text or letters anywhere in the image, no watermark. Photorealistic rendering, soft natural lighting with the warm glow of the figures, no lens flare.
+
+----------------------------------------------------------------------
+Generálás: 2026-12-11, ChatGPT, 1122×1402, elsőre használható (a zárbetét nem látszik, a hornyok és a kilincs igen).
+Szövegrátétel: overlay.py jezuska.json (A: „Idén a Jézuska / is csengetni fog.”), jezuska-b.json (B: „A Jézuska sem jut be. / A betörő pláne nem.”).
+Posztszöveg-javaslat:
+  Idén a Jézuska is csenget. 🎄🔔
+  A Huba biztonsági ajtó MABISZ-minősített, 15 év szerkezeti garanciával, Kistarcsán gyártva.
+  Karácsonyra is az jön be, akit Ön beenged. Ajánlatkérés: www.hubaajto.hu
