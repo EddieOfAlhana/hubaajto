@@ -16,3 +16,12 @@ Jogi megjegyzés: a kép két kitalált figurát mutat, nem a film színészeit;
   A: név és filmcím nélkül, ez mehet fizetett kiemelésbe.
   B: a két keresztnév egyértelműen a filmre utal (a szereplők a 20th Century Studios / Disney tulajdona); organikus posztnak vállalható poén,
      fizetett hirdetésbe nem javasolt (jogosulti panasz, Meta-elutasítás kockázata).
+
+----------------------------------------------------------------------
+2. kör, 2026-12-29 (Zoltán kérésére):
+  A2: az A változat egy plusz sorral – „Nincs szükség Kevinre, / ha a házat Huba ajtó védi.” (reszkessetek-a2.json).
+  V2 „Kevin bent vacsorázik”: ugyanabban a ChatGPT-beszélgetésben kért szerkesztés, a betörők, az ajtó és a hó változatlan,
+      a fal bal oldalán kivilágított nappaliablak, bent egy kilenc év körüli fiú pizsamában a kanapén vacsorázik a tévé előtt, mellette karácsonyfa.
+      Felirat: „Kevin idén nyugodtan vacsorázik. / A házat Huba ajtó védi.” (reszkessetek-kevin.json). A fiú kitalált figura, nem a film szereplőjének arcmása.
+  Szerkesztő prompt: Make a second version of this image. Keep the same house, the same anthracite door (unchanged, closed, undamaged, three vertical grooves, lever handle), the same two burglars with the same faces, clothes and poses, the same bent crowbars, drill and tool bag in the snow, the same style, light and vertical 4:5 format. Change only this: in the wall to the left of the door there is now a large, warmly lit living-room window, clearly visible and not hidden behind the burglars (move the burglars slightly if needed). Through the window we see a boy of about nine in pyjamas, an original invented child who does not resemble any real person or film character, sitting comfortably on a sofa next to a decorated Christmas tree, calmly eating dinner from a plate on his lap in the glow of a television, completely relaxed, not looking outside, unbothered by the burglars. The burglars do not notice him. Keep the upper left third of the image (dark night sky and roof) and the lower left corner (untouched snow) calm and empty for typography that will be added later. No text or letters anywhere, no logos, no watermark.
+  Jogi megjegyzés: a „Kevin” név ugyanúgy a filmre utal, mint a B változat két keresztneve; név nélkül csak az eredeti A változat van.
